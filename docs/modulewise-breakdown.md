@@ -108,6 +108,14 @@ class MappingResult(BaseModel):
 *   **Strict Rules Enforcement**:
     *   If a field label matches any string/category in `preferences.application_rules.never_guess`, `confident` must be set to `false`.
     *   If there is no logical match in `profile.json` for a required field, set `confident = false`.
+*   **Prompt Boundary**:
+    *   Send a compact schema to the LLM: field id, tag, type, label, required, and choice labels/values.
+    *   Do not send browser selectors to the LLM; selectors are only for deterministic filler code.
+*   **Post-LLM Safety Normalization**:
+    *   Ignore mappings for unknown field ids.
+    *   Add missing fields back as `confident = false`.
+    *   Downgrade invalid choice values to `confident = false`.
+    *   Downgrade file uploads until explicit file handling exists.
 
 ### 3.3 Filler Module (`src/services/filler.py`)
 *   **Responsibility**: Receive `MappingResult` and execute deterministic page commands.

@@ -214,7 +214,7 @@ EXTRACTOR_JS = """
     for (const el of elements) {
         if (!isVisible(el)) continue;
         if (el.disabled) continue;
-        if (el.type === 'hidden') continue;
+        if (['hidden', 'submit', 'button', 'reset', 'image'].includes(el.type)) continue;
 
         // Group radio buttons and checkboxes by name
         if ((el.type === 'radio' || el.type === 'checkbox') && el.name) {
