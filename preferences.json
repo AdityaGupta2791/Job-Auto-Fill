@@ -1,0 +1,135 @@
+{
+  "target_roles": [
+    "Software Engineer",
+    "Software Development Engineer",
+    "SDE 1",
+    "Associate Software Engineer",
+    "Full Stack Developer",
+    "Full Stack Engineer",
+    "Junior Software Engineer",
+    "Backend Developer",
+    "Frontend Developer",
+    "Node.js Developer",
+    "React Developer",
+    "Next.js Developer",
+    "MERN Stack Developer",
+    "Web Developer"
+  ],
+
+  "experience_level": {
+    "target": [
+      "Fresher",
+      "Entry Level",
+      "Graduate",
+      "0-1 years",
+      "0-2 years",
+      "1-3 years"
+    ],
+    "avoid": [
+      "Senior",
+      "Lead",
+      "Principal",
+      "Staff",
+      "Manager",
+      "5+ years experience",
+      "7+ years experience"
+    ]
+  },
+
+  "locations": {
+    "primary": [
+      "Mumbai",
+      "Mumbai Metropolitan Region"
+    ],
+    "secondary": [
+      "Remote",
+      "Hybrid"
+    ],
+    "acceptable": [
+      "Pune",
+      "Bengaluru",
+      "Hyderabad",
+      "Gurugram",
+      "Noida",
+      "Chennai"
+    ],
+    "relocation_required": false
+  },
+
+  "work_mode": {
+    "preferred": [
+      "Remote",
+      "Hybrid",
+      "On-site"
+    ]
+  },
+
+  "technology_preferences": {
+    "strong_match": [
+      "JavaScript",
+      "TypeScript",
+      "React.js",
+      "Next.js",
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "PostgreSQL",
+      "MongoDB",
+      "AWS",
+      "Full Stack Development"
+    ],
+
+    "acceptable": [
+      "Frontend Development",
+      "Backend Development",
+      "Web Development",
+      "Software Development"
+    ]
+  },
+
+  "job_quality": {
+    "prefer": [
+      "Direct company job posting",
+      "Official company careers page",
+      "Verified employer",
+      "Clearly defined job description",
+      "Real company and identifiable hiring team"
+    ],
+
+    "avoid": [
+      "Obvious scam postings",
+      "Unclear company identity",
+      "Requests for payment",
+      "Requests for sensitive financial information before hiring",
+      "Duplicate or suspicious job postings",
+      "Jobs with clearly misleading information"
+    ]
+  },
+
+  "application_strategy": {
+    "apply_to_good_matches": true,
+    "do_not_reject_only_because": [
+      "Job title differs slightly from target title",
+      "One non-core technology is missing",
+      "Job description contains additional technologies that are not required"
+    ],
+
+    "reject_if": [
+      "Clearly requires substantially more experience than profile",
+      "Role is primarily unrelated to software development",
+      "Mandatory technology/domain is completely outside profile",
+      "Requires relocation when relocation is explicitly mandatory and location is not acceptable",
+      "Job appears suspicious or fraudulent"
+    ]
+  },
+
+  "automation_preferences": {
+    "user_opens_job_page_manually": true,
+    "automation_starts_on_current_page": true,
+    "search_for_jobs": false,
+    "automatically_open_jobs": false,
+    "automatically_submit_application": false,
+    "always_stop_before_submission": true,
+    "user_reviews_before_submission": true
+  }
+}

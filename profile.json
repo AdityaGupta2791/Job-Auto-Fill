@@ -1,0 +1,185 @@
+{
+  "personal": {
+    "full_name": "Aditya Gupta",
+    "phone": "+91-8080636644",
+    "email": "adityagupta2791@gmail.com",
+    "linkedin": "https://linkedin.com/in/adityagupta2791",
+    "github": "https://github.com/AdityaGupta2791",
+    "location": {
+      "city": "Mumbai",
+      "country": "India"
+    }
+  },
+
+  "professional": {
+    "current_title": "Software Engineer",
+    "primary_role": "Software Engineer",
+    "experience_type": "Full Stack Development",
+    "summary": "Software Engineer who shipped 6 production applications in 4 months as an AI-augmented developer, translating PRDs into deployed products. Skilled with React, Node.js, Express, PostgreSQL, and AWS — building payment, auth, and third-party API integrations end-to-end."
+  },
+
+  "education": {
+    "degree": "Bachelor of Engineering in Information Technology",
+    "institution": "Thakur College of Engineering and Technology",
+    "location": "Mumbai",
+    "start_year": 2022,
+    "end_year": 2026,
+    "cgpa": "9.00/10"
+  },
+
+  "skills": {
+    "programming_languages": [
+      "C++",
+      "JavaScript (ES6+)"
+    ],
+
+    "frontend": [
+      "React.js",
+      "Next.js",
+      "TypeScript"
+    ],
+
+    "backend": [
+      "Node.js",
+      "Express.js",
+      "RESTful APIs",
+      "Postman",
+      "Webhooks"
+    ],
+
+    "databases": [
+      "PostgreSQL",
+      "MongoDB"
+    ],
+
+    "cloud_and_deployment": [
+      "AWS",
+      "AWS EC2",
+      "AWS S3",
+      "AWS SES",
+      "AWS RDS",
+      "AWS Route 53",
+      "Vercel",
+      "Render"
+    ],
+
+    "version_control": [
+      "Git",
+      "GitHub"
+    ],
+
+    "core_cs": [
+      "Data Structures and Algorithms",
+      "Object-Oriented Programming",
+      "Agile Methodology"
+    ],
+
+    "ai_assisted_development": [
+      "Claude Code",
+      "Lovable",
+      "OpenAI Codex"
+    ]
+  },
+
+  "experience": [
+    {
+      "company": "Stackbinary",
+      "title": "AI-Augmented Full Stack Developer",
+      "work_mode": "On-site",
+      "start_date": "March 2026",
+      "end_date": "June 2026",
+      "responsibilities": [
+        "Shipped 6 production full-stack applications in 4 months, translating PRDs into deployed products using Claude Code.",
+        "Reviewed, tested, and debugged AI-generated code across React, Node.js, Express, and PostgreSQL.",
+        "Caught logic and integration bugs before raising pull requests for senior review.",
+        "Deployed production applications across AWS, Vercel, and Render.",
+        "Managed environment configuration and build settings for production releases.",
+        "Presented work directly to clients and implemented requested changes through final delivery."
+      ]
+    },
+
+    {
+      "company": "CortexDynamics",
+      "title": "Full Stack Developer",
+      "work_mode": "Remote",
+      "start_date": "December 2024",
+      "end_date": "March 2025",
+      "responsibilities": [
+        "Delivered 7 responsive pages for the company's official website using React, Vite, and Tailwind CSS.",
+        "Contributed to a modular architecture of 50+ reusable components.",
+        "Integrated login and signup flows with client-side form validation and state management."
+      ]
+    },
+
+    {
+      "company": "DentalHiFi",
+      "title": "Web Developer Intern",
+      "work_mode": "Remote",
+      "start_date": "March 2024",
+      "end_date": "June 2024",
+      "responsibilities": [
+        "Assisted in migrating the company website from WordPress to React by building frontend components and supporting the migration effort."
+      ]
+    }
+  ],
+
+  "projects": [
+    {
+      "name": "AI-Assisted Trip Booking Platform",
+      "technologies": [
+        "React",
+        "Express",
+        "Prisma",
+        "PostgreSQL",
+        "Razorpay",
+        "Gemini LLM"
+      ],
+      "date": "May 2026",
+      "highlights": [
+        "Developed AI-powered trip search and content generation features using Google Gemini.",
+        "Established a modular Express and PostgreSQL backend for trip management, bookings, payments, and admin workflows.",
+        "Implemented secure online booking and payment workflows using Razorpay with payment verification and booking confirmation."
+      ]
+    },
+
+    {
+      "name": "Full-Stack E-Commerce Website",
+      "technologies": [
+        "MERN Stack",
+        "JWT",
+        "Cloudinary",
+        "Razorpay"
+      ],
+      "date": "October 2025",
+      "highlights": [
+        "Architected and developed a full-stack e-commerce platform using the MERN stack following MVC architecture.",
+        "Implemented product management, cart operations, and end-to-end order lifecycle workflows.",
+        "Built an Admin dashboard for inventory and order management with secure product CRUD operations."
+      ]
+    }
+  ],
+
+  "application_rules": {
+    "auto_fill_only_if_confident": true,
+    "never_invent_information": true,
+    "never_guess": [
+      "salary expectations",
+      "current salary",
+      "notice period",
+      "years of experience",
+      "work authorization",
+      "visa status",
+      "sponsorship requirements",
+      "date of birth",
+      "gender",
+      "marital status",
+      "government ID",
+      "address",
+      "references",
+      "application-specific answers"
+    ],
+    "unknown_required_field_action": "STOP_AND_ASK_USER",
+    "review_before_submit": true,
+    "submit_application": false
+  }
+}
