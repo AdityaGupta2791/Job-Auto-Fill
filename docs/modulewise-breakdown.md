@@ -123,6 +123,10 @@ class MappingResult(BaseModel):
 *   **Handling Logic**:
     *   `confident == True`: Fill the element (`page.fill`, `page.select_option`, or `page.check`).
     *   `confident == False`: Skip element (do not input anything). Keep reference of skipped fields.
+*   **Safety Boundary**:
+    *   Never call `submit`, click buttons, press Enter to submit, or interact with submit/reset/button inputs.
+    *   File uploads remain skipped until explicit resume-file handling is designed.
+    *   Return a `FillResult` report with filled/skipped/failed counts for the review gate.
 
 ### 3.4 Drafter Module (`src/services/drafter.py`)
 *   **Responsibility**: Batch-compile all unmapped or low-confidence questions (`confident == False`) and generate tailored answers.
